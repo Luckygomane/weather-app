@@ -1,0 +1,161 @@
+//html//
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<div class="weather-card">
+    <div class="search">
+        <input type="text" placeholder="Enter city name">
+        <button><i class="fa-solid fa-magnifying-glass"></i></button>
+    </div>
+
+    <div class="weather-display">
+        <img src="https://static.vecteezy.com/system/resources/previews/024/825/182/original/3d-weather-icon-day-with-rain-free-png.png" alt="Weather Icon" class="weather-icon">
+        <h1 class="temp">16°c</h1>
+        <h2 class="city">Mumbai</h2>
+        <p class="description">Rainy</p>
+    </div>
+
+    <div class="weather-details">
+        <div class="col">
+            <i class="fa-solid fa-water"></i>
+            <div>
+                <p class="humidity">85%</p>
+                <p>Humidity</p>
+            </div>
+        </div>
+        <div class="col">
+            <i class="fa-solid fa-wind"></i>
+            <div>
+                <p class="wind">24 km/h</p>
+                <p>Wind Speed</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
+
+//css code//
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #222;
+}
+
+.weather-card {
+    width: 90%;
+    max-width: 450px;
+    background: linear-gradient(135deg, #5b21b6, #3b82f6);
+    color: #fff;
+    padding: 40px 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.search {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.search input {
+    border: 0;
+    outline: 0;
+    background: #ebfffc;
+    color: #555;
+    padding: 10px 25px;
+    height: 50px;
+    border-radius: 25px;
+    flex: 1;
+    margin-right: 15px;
+    font-size: 16px;
+}
+
+.search button {
+    border: 0;
+    outline: 0;
+    background: #ebfffc;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.search button:hover {
+    background: #d1fff8;
+}
+
+.weather-display {
+    padding: 30px 0;
+}
+
+.weather-icon {
+    width: 150px;
+    margin-top: 20px;
+}
+
+.temp {
+    font-size: 80px;
+    font-weight: 600;
+}
+
+.city {
+    font-size: 45px;
+    font-weight: 500;
+    margin-top: -10px;
+}
+
+.description {
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.weather-details {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 0 20px;
+    margin-top: 40px;
+}
+
+.col {
+    display: flex;
+    align-items: center;
+    text-align: left;
+}
+
+.col i {
+    font-size: 35px;
+    margin-right: 15px;
+}
+
+.humidity, .wind {
+    font-size: 24px;
+    font-weight: 500;
+}
+
